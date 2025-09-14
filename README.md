@@ -3,7 +3,7 @@
 - Updates Resume headline every 10 seconds to become relevant in the naukri recruiter search page
 - This is the bare minimum of the code to update your naukri profile
 - checkout the code at main.js and do changes as you want for your own personal preference
-- its only 78 lines long
+- its only 78 lines long :/
 
 ### How to use
 
